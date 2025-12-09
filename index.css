@@ -1,0 +1,65 @@
+body {
+    background-image: url("train.png.webp");
+    backdrop-filter: inherit;
+    background-size: cover;
+    color: black;
+    text-align: center;
+}
+h1 {
+   padding-top: 25px;
+   font-size: xx-large;
+   font-weight: bold;
+}
+#count-el {
+    font-size: xx-large;
+    font-weight: bold;
+}
+.increment-btn {
+    background: rgb(109, 21, 21);
+    border-radius: 15px;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: large;
+}
+.save-btn {
+    background: rgb(21, 109, 34);
+    border-radius: 15px;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: large;
+}
+.reset-btn {
+    background: rgb(109, 21, 87);
+    border-radius: 15px;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: large;
+}
+.undo-btn {
+    background: rgb(21, 34, 109);
+    border-radius: 15px;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: large;
+}
+.buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+#save-el {
+    color: rgb(31, 7, 70);
+    margin-top: 20px;
+    font-size: large;
+    font-weight: bold;
+}
